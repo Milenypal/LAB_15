@@ -29,3 +29,11 @@ jobs:
     - run: npm ci
     - run: npm run build --if-present
     - run: npm test
+    - run: npm run build --if-present
+
+    - name: Subir compilado
+      uses: actions/upload-artifact@v4
+      with:
+          name: dist
+          path: dist/
+
